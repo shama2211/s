@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPIX WATCH — Премиальные часы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">SHOPIX<span>WATCH</span></a>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О нас</a>
+    </nav>
+    <button class="cart-button" id="cartButton">
+      Корзина <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">КОЛЛЕКЦИЯ 2026</p>
+        <h1>Время — это<br><span>искусство.</span></h1>
+        <p class="hero-description">
+          Откройте коллекцию часов, в которой каждая деталь говорит о стиле,
+          характере и совершенстве.
+        </p>
+        <a class="gold-button" href="#catalog">Смотреть коллекцию</a>
+      </div>
+      <div class="hero-image"></div>
+      <div class="hero-number">01 / 100</div>
+    </section>
+
+    <section class="features">
+      <div><span>✦</span><strong>Премиальный стиль</strong><small>Элегантность в каждой детали</small></div>
+      <div><span>◇</span><strong>Большой выбор</strong><small>100 моделей часов</small></div>
+      <div><span>↗</span><strong>Удобный заказ</strong><small>Простая корзина покупок</small></div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SHOPIX COLLECTION</p>
+          <h2>Наша коллекция</h2>
+        </div>
+        <p class="catalog-note">Найдите часы, которые подходят именно вам.</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Поиск часов...">
+        <select id="categoryFilter">
+          <option value="Все">Все часы</option>
+          <option value="Мужские">Мужские</option>
+          <option value="Женские">Женские</option>
+          <option value="Спортивные">Спортивные</option>
+          <option value="Классические">Классические</option>
+        </select>
+        <select id="sortFilter">
+          <option value="default">Сначала популярные</option>
+          <option value="cheap">Сначала дешевле</option>
+          <option value="expensive">Сначала дороже</option>
+        </select>
+      </div>
+
+      <p class="results" id="resultsCount"></p>
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <p class="eyebrow">О SHOPIX WATCH</p>
+      <h2>Ваш стиль. Ваше время.</h2>
+      <p>SHOPIX WATCH — место, где классический дизайн встречается с современным стилем. Выбирайте часы, которые отражают вашу индивидуальность.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#">SHOPIX<span>WATCH</span></a>
+    <p>© 2026 SHOPIX WATCH. Все права защищены.</p>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay">
+    <aside class="cart-panel">
+      <div class="cart-heading">
+        <h2>Ваша корзина</h2>
+        <button id="closeCart" class="close-button">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-bottom">
+        <div class="total-line"><span>Итого:</span><strong id="cartTotal">0 сомони</strong></div>
+        <button id="orderButton" class="gold-button order-button">Оформить заказ</button>
+        <small>Демонстрационный сайт: реальная оплата не подключена.</small>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
